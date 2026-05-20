@@ -1,4 +1,14 @@
 <?php ob_start();
+
+/**
+ * Project: Webbasierter Passwort Generator
+ *
+ * License: GNU General Public License v3.0
+ *
+ * Copyright (c) 2026 Jörg Stöhrmann / Zeronic76
+ *
+ */
+
 $expected_md5 = '65a13e267fd121a5cd6d5866b460c39f';
 ?>
 
