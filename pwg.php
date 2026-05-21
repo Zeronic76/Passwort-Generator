@@ -9,7 +9,7 @@
  *
  */
 
-$expected_md5 = '65a13e267fd121a5cd6d5866b460c39f';
+$expected2 = '65a13e267fd121a5cd6d5866b460c39f';
 ?>
 
 <!DOCTYPE html>
@@ -456,7 +456,7 @@ if ($pos === false) {
     exit;
 }
 $found = substr($html, $pos, strlen($expected));
-if (md5($found) !== $expected_md5) {
+if (md5($found) !== $expected2) {
     echo 'So nicht mein Freund!';
     exit;
 }
